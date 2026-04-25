@@ -1,0 +1,19 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Potent-Strike", "Potent-Strike.csproj", "{DED90ECC-0A71-4CE6-9875-A125647EDBC1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		ExportDebug|Any CPU = ExportDebug|Any CPU
+		ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DED90ECC-0A71-4CE6-9875-A125647EDBC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DED90ECC-0A71-4CE6-9875-A125647EDBC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DED90ECC-0A71-4CE6-9875-A125647EDBC1}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{DED90ECC-0A71-4CE6-9875-A125647EDBC1}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{DED90ECC-0A71-4CE6-9875-A125647EDBC1}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{DED90ECC-0A71-4CE6-9875-A125647EDBC1}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
